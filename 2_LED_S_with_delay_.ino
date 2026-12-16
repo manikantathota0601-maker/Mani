@@ -18,5 +18,4 @@ void loop()
   digitalWrite(sai, LOW);
   delay(1000);
 
-  digitalWrite(adhi, HIGH);
 }
